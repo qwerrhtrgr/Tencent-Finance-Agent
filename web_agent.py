@@ -18,7 +18,7 @@ if raw_key:
     cleaned_key = raw_key.encode("ascii", errors="ignore").decode("ascii")
     os.environ["DEEPSEEK_API_KEY"] = cleaned_key
 else:
-    os.environ["DEEPSEEK_API_KEY"] = ""
+    os.environ["TAVILY_API_KEY"] = "你的Tavily_API_KEY"  
 
 # 配置镜像防止下载超时
 os.environ['HF_ENDPOINT'] = 'https://hf-mirror.com'
